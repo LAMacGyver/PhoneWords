@@ -29,7 +29,15 @@ wordfreq draws on these sources, among others:
 
 The wordfreq project page has the full list and citations.
 
-## PySide6
+## PySide6 (Qt for Python)
 
-Installed separately with pip and not included here. It is available under
-LGPL-3.0, GPL-2.0, GPL-3.0 or a commercial license from The Qt Company.
+This app uses PySide6, which is installed separately with pip. No Qt or PySide6
+code is included in this repository. PySide6 is available under LGPL-3.0,
+GPL-2.0, GPL-3.0 or a commercial license from The Qt Company. The MIT License on
+this repository doesn't change those terms, and anyone who distributes this app
+bundled with Qt or PySide6 must meet them.
+
+See [Qt licensing](https://doc.qt.io/qt-6/licensing.html).
+
+Qt is a trademark of The Qt Company Ltd. This project is not affiliated with or
+endorsed by The Qt Company.

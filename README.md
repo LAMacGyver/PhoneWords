@@ -38,8 +38,18 @@ in `phonewords.json`. Numbers you type aren't saved unless you shortlist a resul
 - Windows: `%APPDATA%\PhoneWords\`
 - Linux: `~/.local/share/PhoneWords/`
 
-## Credits
+## License
 
-Words come from ENABLE, and word frequencies from wordfreq by Robyn Speer.
-See [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md) for the terms that apply to
-`words.txt`.
+The code is under the [MIT License](LICENSE).
+Copyright © 2026 LAMacGyver - Steve Roloc.
+
+Two parts have their own terms, described in
+[THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md):
+
+- `words.txt` is shared under CC BY-SA 4.0. Words come from ENABLE, and word
+  frequencies from wordfreq by Robyn Speer.
+- PySide6 (Qt for Python) is installed separately under its own license.
+
+---
+
+*Created with the assistance of Claude Opus 5.6 by Anthropic.*
