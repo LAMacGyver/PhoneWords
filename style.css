@@ -1,0 +1,39 @@
+:root {
+  color-scheme: light;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  color: #17243b;
+  background: #f5f7f5;
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; }
+main { max-width: 760px; padding: 70px 24px 48px; margin: auto; }
+header { margin-bottom: 36px; }
+.eyebrow { color: #147d66; font-size: .72rem; font-weight: 800; letter-spacing: .15em; }
+h1 { margin: 14px 0; font-size: clamp(2.6rem, 7vw, 4.5rem); line-height: 1.05; letter-spacing: -.05em; }
+h1 span { color: #168b70; }
+header > p:last-child { color: #657185; font-size: 1.05rem; line-height: 1.6; max-width: 520px; }
+.panel, .results { background: white; border: 1px solid #e1e9e5; border-radius: 16px; padding: 30px; box-shadow: 0 12px 40px #17372b0a; }
+h2 { font-size: 1.25rem; margin: 0 0 24px; }
+label { display: block; font-size: .9rem; font-weight: 700; margin-top: 22px; }
+.optional { color: #8b97a5; font-size: .75rem; font-weight: 400; margin-left: 5px; }
+.hint { color: #6f7c8b; font-size: .82rem; line-height: 1.5; margin: 6px 0 10px; }
+input, textarea { width: 100%; border: 1px solid #d6dfdc; border-radius: 8px; padding: 13px 14px; font: inherit; color: #17243b; background: #fbfcfb; }
+textarea { resize: vertical; }
+input:focus, textarea:focus { outline: 2px solid #168b70; outline-offset: 2px; }
+button { width: 100%; border: 0; border-radius: 8px; padding: 15px; margin-top: 24px; background: #147d66; color: white; font: inherit; font-weight: 700; cursor: pointer; }
+button:hover { background: #106650; }
+button:focus-visible { outline: 3px solid #17243b; outline-offset: 3px; }
+button span { margin-left: 8px; }
+.privacy { text-align: center; color: #83908d; font-size: .75rem; margin: 17px 0 0; }
+.results { margin-top: 22px; }
+.results h2 { margin-bottom: 12px; }
+#message { color: #657185; font-size: .9rem; }
+#matches { list-style: none; margin: 18px 0; padding: 0; }
+#matches li { border-top: 1px solid #edf1ef; padding: 13px 0; font-weight: 700; letter-spacing: .04em; overflow-wrap: anywhere; }
+footer { color: #9aa8a2; font-size: .7rem; font-weight: 700; letter-spacing: .08em; text-align: center; padding: 0 24px 40px; }
+footer span { padding: 0 6px; }
+@media (max-width: 500px) {
+  main { padding: 45px 16px 36px; }
+  .panel, .results { padding: 22px; }
+}
