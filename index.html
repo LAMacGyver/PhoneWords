@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PhoneWords — Vanity number finder</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="phonewords.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <main>
+    <header>
+      <p class="eyebrow">A LOCAL VANITY NUMBER FINDER</p>
+      <h1>Make your number<br><span>memorable.</span></h1>
+      <p>Find words hidden in a phone number and explore ideas for your next vanity number.</p>
+    </header>
+
+    <section class="panel" aria-labelledby="form-title">
+      <h2 id="form-title">Find your phone words</h2>
+      <form id="converter">
+        <label for="number">Phone number</label>
+        <p class="hint" id="number-hint">Enter 3–15 digits. Formatting is kept in your results.</p>
+        <input id="number" name="number" type="tel" inputmode="tel" autocomplete="tel" placeholder="1-800-356-9377" aria-describedby="number-hint" required>
+
+        <label for="words">Add your own words <span class="optional">optional</span></label>
+        <p class="hint" id="words-hint">Add business names, places, or other ideas, separated by spaces or commas.</p>
+        <textarea id="words" name="words" rows="3" maxlength="5000" placeholder="flowers, local, delivery" aria-describedby="words-hint"></textarea>
+        <button type="submit">Find phone words <span aria-hidden="true">→</span></button>
+      </form>
+      <p class="privacy">Everything stays on this device. No account or internet connection needed.</p>
+    </section>
+
+    <section id="results" class="results" aria-labelledby="results-title" hidden>
+      <div class="results-heading">
+        <div>
+          <p class="eyebrow">YOUR MATCHES</p>
+          <h2 id="results-title">Vanity number ideas</h2>
+        </div>
+      </div>
+      <p id="message" role="status" aria-live="polite"></p>
+      <ul id="matches"></ul>
+      <p class="hint">Digits 0 and 1 stay as numbers. Matches use the standard telephone keypad and may include more than one word.</p>
+    </section>
+  </main>
+  <footer>PHONEWORDS <span>·</span> Made for memorable connections</footer>
+</body>
+</html>
